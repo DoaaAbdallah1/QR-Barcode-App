@@ -138,6 +138,16 @@ class AppTheme {
           side: const WidgetStatePropertyAll(BorderSide.none),
         ),
       ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+        //  backgroundColor: cs.secondaryContainer,
+          foregroundColor: cs.primary,
+          minimumSize: const Size.fromHeight(54),
+          elevation: 0,
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(50)),
+          side: BorderSide(color: cs.primary),
+        ),
+      ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
           backgroundColor: cs.primary,

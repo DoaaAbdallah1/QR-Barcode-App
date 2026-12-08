@@ -8,6 +8,10 @@ QR & Barcode App is designed to make working with QR codes and barcodes simple a
 
 The app provides an organized interface for creating, reading, saving, and sharing code information.
 
+## Demo
+
+https://github.com/user-attachments/assets/4d5a98b9-512f-47b3-8223-ceebcff1b0ed
+
 ## Features
 
 ### 1. QR Code & Barcode Generation
