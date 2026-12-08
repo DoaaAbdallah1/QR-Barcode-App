@@ -1,0 +1,29 @@
+name: qr_app
+description: Bilingual monochrome QR & Barcode generator and scanner.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  barcode_widget: ^2.0.4
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  gal: ^2.3.0
+  google_fonts: ^6.2.1
+  iconsax_flutter: ^1.0.1
+  intl: any
+  mobile_scanner: ^5.2.3
+  path_provider: ^2.1.4
+  provider: ^6.1.2
+  qr_flutter: ^4.1.0
+  share_plus: ^10.0.2
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  generate: true
