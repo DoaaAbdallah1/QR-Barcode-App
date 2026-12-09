@@ -481,6 +481,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Couldn\'t save the image'**
   String get errSave;
+
+  /// No description provided for @camDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera access is denied. Enable it from the app settings, then try again.'**
+  String get camDenied;
+
+  /// No description provided for @camError.
+  ///
+  /// In en, this message translates to:
+  /// **'The camera couldn\'t start. Please try again.'**
+  String get camError;
+
+  /// No description provided for @retry.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get retry;
+
+  /// No description provided for @camOffTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera is off'**
+  String get camOffTitle;
+
+  /// No description provided for @openSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Open settings'**
+  String get openSettings;
 }
 
 class _AppLocalizationsDelegate

@@ -63,5 +63,10 @@
  "errMap": "Paste a Google/Apple Maps link or enter valid coordinates",
  "errEnd": "End time must be after the start time",
  "errStart": "Please pick a start date and time",
- "errSave": "Couldn't save the image"
+ "errSave": "Couldn't save the image",
+ "camDenied": "Camera access is denied. Enable it from the app settings, then try again.",
+"camError": "The camera couldn't start. Please try again.",
+"retry": "Try again",
+"camOffTitle": "Camera is off",
+"openSettings": "Open settings"
 }

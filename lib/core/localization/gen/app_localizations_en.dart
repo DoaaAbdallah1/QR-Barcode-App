@@ -200,4 +200,20 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get errSave => 'Couldn\'t save the image';
+
+  @override
+  String get camDenied =>
+      'Camera access is denied. Enable it from the app settings, then try again.';
+
+  @override
+  String get camError => 'The camera couldn\'t start. Please try again.';
+
+  @override
+  String get retry => 'Try again';
+
+  @override
+  String get camOffTitle => 'Camera is off';
+
+  @override
+  String get openSettings => 'Open settings';
 }

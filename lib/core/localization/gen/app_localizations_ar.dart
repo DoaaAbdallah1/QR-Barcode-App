@@ -199,4 +199,20 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get errSave => 'تعذّر حفظ الصورة';
+
+  @override
+  String get camDenied =>
+      'تم رفض إذن الكاميرا. فعّله من إعدادات التطبيق ثم أعد المحاولة.';
+
+  @override
+  String get camError => 'تعذّر تشغيل الكاميرا. حاول مرة أخرى.';
+
+  @override
+  String get retry => 'إعادة المحاولة';
+
+  @override
+  String get camOffTitle => 'الكاميرا متوقفة';
+
+  @override
+  String get openSettings => 'فتح الإعدادات';
 }
